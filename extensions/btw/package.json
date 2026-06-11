@@ -1,0 +1,14 @@
+{
+  "name": "btw-extension",
+  "version": "1.0.0",
+  "description": "Pi extension. The /btw slash command for asking side questions without polluting the main conversation.",
+  "type": "module",
+  "pi": {
+    "extensions": ["./index.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  }
+}

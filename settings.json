@@ -1,0 +1,13 @@
+{
+  "lastChangelogVersion": "0.79.1",
+  "defaultProvider": "opencode",
+  "defaultModel": "mimo-v2.5-free",
+  "defaultThinkingLevel": "high",
+  "packages": [
+    "npm:pi-web-access",
+    "npm:@spences10/pi-confirm-destructive",
+    "npm:pi-rtk-optimizer",
+    "npm:pi-subagents"
+  ],
+  "hideThinkingBlock": true
+}

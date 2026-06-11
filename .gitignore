@@ -1,0 +1,21 @@
+# Credentials - never version these
+auth.json
+
+# Trust decisions - machine-specific
+trust.json
+
+# Session history - personal data
+sessions/
+
+# Installed npm packages - restored via `pi update`
+npm/
+
+# Node modules from extensions
+node_modules/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
